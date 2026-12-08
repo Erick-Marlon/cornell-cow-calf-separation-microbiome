@@ -1,4 +1,22 @@
 # Cornell 16S rRNA Gene Sequencing and Microbiome Analysis
+![R](https://img.shields.io/badge/R-4.5.3-276DC3?logo=r&logoColor=white)
+![DADA2](https://img.shields.io/badge/DADA2-1.38.0-2E8B57)
+![phyloseq](https://img.shields.io/badge/phyloseq-1.54.0-6A5ACD)
+![SLURM](https://img.shields.io/badge/HPC-SLURM-555555)
+
+## Pipeline
+
+```mermaid
+flowchart LR
+    A[Raw reads] --> B[FastQC / MultiQC]
+    B --> C[Cutadapt + fastp]
+    C --> D[FastQC / MultiQC]
+    D --> E[DADA2 filtering]
+    E --> F[FastQC / MultiQC]
+    F --> G[ASV inference<br>per run]
+    G --> H[SILVA taxonomy]
+    H --> I[phyloseq object]
+```
 
 ## Project Overview
 
