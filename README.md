@@ -76,20 +76,6 @@ Sample matching, missing metadata matches, ProjectID mappings, read depth by Pro
 
 The combined phyloseq object was saved as `ps_raw.rds`, alongside the combined ASV and taxonomy tables.
 
-### 7. Phyloseq Quality Control
-
-A dedicated quality-control workflow was used to assess the combined phyloseq object. The outputs include:
-
-- General dataset summary.
-- Sequencing read depth per sample and read-depth summary.
-- Alpha-diversity metrics, including Observed richness, Shannon, and Simpson indices.
-- Taxonomic classification coverage.
-- Missing metadata values and missing values by sample.
-- ASV abundance distribution.
-- Quality-control plots and a text summary report.
-
-These outputs support the assessment of dataset structure, sequencing depth, taxonomic annotation, metadata completeness, and ASV abundance patterns before downstream analyses.
-
 ## Repository Organization
 
 The public repository contains portable versions of the analysis scripts, organized by workflow stage.
