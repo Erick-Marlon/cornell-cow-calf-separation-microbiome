@@ -19,13 +19,11 @@ This repository contains the scripts and documentation used to process and analy
 
 The workflow covers sequencing data quality control, read preprocessing, DADA2-based amplicon sequence variant (ASV) inference, taxonomic classification, and construction and quality assessment of a combined phyloseq object.
 
-The analysis was performed by Erick Marlon Pereira, with support from Samantha Seibel and under the supervision of Dr. Erika Ganda.
-
 ## Project Description
 
 The project investigates the effects of delayed cow-calf separation on the animal microbiome. This repository documents the computational workflow developed to process the 16S rRNA gene sequencing data generated for the project.
 
-The two sequencing runs were processed independently during ASV inference and subsequently combined for downstream data integration and quality assessment.
+The two sequencing runs were processed independently during ASV inference and subsequently combined for downstream data integration.
 
 ## Computational Environment
 
