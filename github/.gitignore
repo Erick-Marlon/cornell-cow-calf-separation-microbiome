@@ -1,0 +1,29 @@
+# Raw sequencing data and intermediate results
+/0.0-raw/
+/0.1-qc/
+/1.0-fastp/
+/1.1-fastp-qc/
+/1.2-dada2-trimming/
+/1.3-dada2-trimming-qc/
+/2.0-dada2/
+/3.0-phyloseq/
+
+# Private metadata
+/data/
+
+# SILVA reference databases
+/ref/silva_nr99_v144_toGenus_trainset.fa.gz
+/ref/silva_v144_assignSpecies.fa.gz
+
+# Execution logs
+*.out
+*.err
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Operating system files
+.DS_Store
+Thumbs.db
